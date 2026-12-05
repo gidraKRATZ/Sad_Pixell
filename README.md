@@ -5,8 +5,9 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sad_Pixell&color=5b7a8c&labelColor=0b0f12&style=for-the-badge&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=gidraKRATZ&color=5b7a8c&labelColor=0b0f12&style=for-the-badge&label=PROFILE+VIEWS" />
   <img src="https://img.shields.io/badge/Опыт-2--3%20года-14262c?style=for-the-badge&labelColor=0b0f12&color=c8975a" />
+  <img src="https://img.shields.io/badge/Location-Osh-14262c?style=for-the-badge&labelColor=0b0f12&color=5b7a8c" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f12,50:5b7a8c,100:0b0f12&height=2" />
@@ -42,28 +43,10 @@
 ## 📊 Статистика
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sad_Pixell&show_icons=true&count_private=true&title_color=c8975a&text_color=c9d1d9&icon_color=5b7a8c&bg_color=0b0f12&border_color=1c3a44" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sad_Pixell&layout=compact&title_color=c8975a&text_color=c9d1d9&bg_color=0b0f12&border_color=1c3a44" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gidraKRATZ&show_icons=true&count_private=true&title_color=c8975a&text_color=c9d1d9&icon_color=5b7a8c&bg_color=0b0f12&border_color=1c3a44" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gidraKRATZ&layout=compact&title_color=c8975a&text_color=c9d1d9&bg_color=0b0f12&border_color=1c3a44" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sad_Pixell&background=0b0f12&border=1c3a44&stroke=1c3a44&ring=c8975a&fire=c8975a&currStreakNum=c9d1d9&currStreakLabel=c8975a&sideNums=c9d1d9&sideLabels=8FB3C4&dates=5b7a8c" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sad_Pixell&bg_color=0b0f12&color=c9d1d9&line=5b7a8c&point=c8975a&area=true&area_color=1c3a44&title_color=c8975a&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Sad_Pixell/Sad_Pixell/output/github-snake-dark.svg" width="100%" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0f12,50:5b7a8c,100:0b0f12&height=2" />
-
-## 📫 Связь
-
-<p align="center">
-  <a href="mailto:saidislom20042018@gmail.com"><img src="https://img.shields.io/badge/Email-14262c?style=for-the-badge&logo=gmail&logoColor=c8975a" /></a>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:5b7a8c,50:1c3a44,100:0b0f12&section=footer&animation=twinkling" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gidraKRATZ&background=0b0f12&border=1c3a44&stroke=1c3a44&ring=c8975a&fire=c8975a&currStreakNum=c9d1d9&currStreakLabel=c8975a&sideNums=c9d1d9&sideLabels=8FB3C4&dates=5b7a8c" />
+</
