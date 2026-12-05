@@ -1,4 +1,4 @@
-<img width="1596" height="947" alt="image" src="https://github.com/user-attachments/assets/6d2217a9-4c4a-406c-81e5-e91417552338" /># Sad_Pixell
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:0a3069,100:1f6feb&text=Sad_Pixell&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Backend%20%2F%20Frontend%20Developer%20%C2%B7%20Game%20Dev&descAlignY=58&descSize=20" />
 
 <p align="center">
